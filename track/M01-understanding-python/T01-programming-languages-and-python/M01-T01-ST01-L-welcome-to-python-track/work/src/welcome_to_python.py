@@ -1,1 +1,6 @@
-print("hello pallavi")
+percentage = 72
+active_backlogs = 0
+if percentage >= 72 and active_backlogs == 0:
+    print("Eligible")
+else:
+    print("Not Eligible")
